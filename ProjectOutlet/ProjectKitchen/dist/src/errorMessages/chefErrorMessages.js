@@ -1,0 +1,17 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.ERROR_TAKING_FROM_STORAGE = exports.TOOLS_NOT_USED_PROPERLY_ORDER_EXPIRED = exports.TOOLS_NOT_USED_PROPERLY = exports.ORDER_IS_VALID = exports.ORDER_IS_NEW = exports.ORDER_IS_ABANDONED = exports.ORDER_HAS_EXPIRED = exports.ORDER_CANNOT_BE_DELIVERED = exports.RACIPE_NOT_VALID = exports.ORDER_WAS_NOT_SUCCESSFULLY_PREPARED = exports.ORDER_IS_NULL = exports.FINAL_INGREDIENT_NOT_VALID = exports.INGREDIENTS_DONT_MATCH = exports.INVALID_TTL = void 0;
+exports.INVALID_TTL = "The TTL cannot be a negative number";
+exports.INGREDIENTS_DONT_MATCH = "The provided ingredients do not match the provided tool";
+exports.FINAL_INGREDIENT_NOT_VALID = "The final ingredients resulted from tools is not valid";
+exports.ORDER_IS_NULL = "Chef's order is null";
+exports.ORDER_WAS_NOT_SUCCESSFULLY_PREPARED = "An error accured while preparing the order and the order is now abandoned";
+exports.RACIPE_NOT_VALID = "The recipe is not valid";
+exports.ORDER_CANNOT_BE_DELIVERED = "The order cannot be assambled because it's state is not done";
+exports.ORDER_HAS_EXPIRED = "The order expired";
+exports.ORDER_IS_ABANDONED = "The order abandoned";
+exports.ORDER_IS_NEW = "The order is new, it cannot be assambled";
+exports.ORDER_IS_VALID = "The order is valid";
+exports.TOOLS_NOT_USED_PROPERLY = "The tools did not work properly";
+exports.TOOLS_NOT_USED_PROPERLY_ORDER_EXPIRED = "The tools did not work properly because the order expired";
+exports.ERROR_TAKING_FROM_STORAGE = "The ingredients couldn't be taken from the storage";

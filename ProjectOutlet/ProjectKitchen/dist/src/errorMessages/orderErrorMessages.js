@@ -1,0 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.INVALID_QUANTITIES = exports.INVALID_CONFIGURATED_MAX_PRODUCT_QUANTITY = exports.INVALID_CONFIGURATED_MIN_PRODUCT_QUANTITY = exports.MAXIMUM_CAPACITY_SMALLER_THAN_MINIMUM = exports.INVALID_MAX_CAPACITY = exports.INVALID_MIN_CAPACITY = exports.INVALID_CONFIGURATED_MAX_CAPACITY = exports.INVALID_CONFIGURATED_MIN_CAPACITY = void 0;
+const defaultOrderConfig_1 = require("../config/defaultOrderConfig");
+const defaultProductConfig_1 = require("../config/defaultProductConfig");
+exports.INVALID_CONFIGURATED_MIN_CAPACITY = "The configurated minimum capacity cannot be smaller than 0";
+exports.INVALID_CONFIGURATED_MAX_CAPACITY = "The configurated maximum capacity cannot be smaller or equal to 0";
+exports.INVALID_MIN_CAPACITY = `The minimum capacity cannot be smaller than ${defaultOrderConfig_1.MIN_PRODUCT_ENTRIES}`;
+exports.INVALID_MAX_CAPACITY = `The maximum capacity cannot be smaller than ${defaultOrderConfig_1.MIN_PRODUCT_ENTRIES} or bigger than ${defaultOrderConfig_1.MAX_PRODUCT_ENTRIES}`;
+exports.MAXIMUM_CAPACITY_SMALLER_THAN_MINIMUM = "The maximum capacity cannot be smaller than the minimum capacity";
+exports.INVALID_CONFIGURATED_MIN_PRODUCT_QUANTITY = "The configurated minimum quantity for a product cannot be smaller than 0";
+exports.INVALID_CONFIGURATED_MAX_PRODUCT_QUANTITY = "The configurated maximum quantity for a product cannot be smaller or equal to 0";
+exports.INVALID_QUANTITIES = `The maximum quantity for a product cannot be smaller than ${defaultProductConfig_1.MIN_PRODUCT_QUANTITY} or bigger than ${defaultProductConfig_1.MAX_PRODUCT_QUANTITY}`;

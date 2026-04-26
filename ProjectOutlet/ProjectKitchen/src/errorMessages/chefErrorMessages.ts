@@ -1,0 +1,14 @@
+export const INVALID_TTL = "The TTL cannot be a negative number";
+export const INGREDIENTS_DONT_MATCH = "The provided ingredients do not match the provided tool";
+export const FINAL_INGREDIENT_NOT_VALID = "The final ingredients resulted from tools is not valid"; 
+export const ORDER_IS_NULL = "Chef's order is null"
+export const ORDER_WAS_NOT_SUCCESSFULLY_PREPARED = "An error accured while preparing the order and the order is now abandoned"
+export const RACIPE_NOT_VALID = "The recipe is not valid"
+export const ORDER_CANNOT_BE_DELIVERED = "The order cannot be assambled because it's state is not done"
+export const ORDER_HAS_EXPIRED = "The order expired"
+export const ORDER_IS_ABANDONED = "The order abandoned"
+export const ORDER_IS_NEW = "The order is new, it cannot be assambled"
+export const ORDER_IS_VALID = "The order is valid"
+export const TOOLS_NOT_USED_PROPERLY = "The tools did not work properly"
+export const TOOLS_NOT_USED_PROPERLY_ORDER_EXPIRED = "The tools did not work properly because the order expired"
+export const ERROR_TAKING_FROM_STORAGE = "The ingredients couldn't be taken from the storage"

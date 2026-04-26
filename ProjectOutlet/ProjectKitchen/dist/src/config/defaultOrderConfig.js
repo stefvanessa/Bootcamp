@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.DEFAULT_CLIENT_ID = exports.MAX_PRODUCT_ENTRIES = exports.MIN_PRODUCT_ENTRIES = exports.ORDER_TTL = exports.ORDER_DEFAULT_TTL = void 0;
+const configHelper_1 = require("../helper/configHelper");
+const argv = (0, configHelper_1.extractArguments)();
+exports.ORDER_DEFAULT_TTL = 180000;
+exports.ORDER_TTL = (argv.orderTTL || argv.maxNumberOfChefs === 0) ? argv.orderTTL : exports.ORDER_DEFAULT_TTL;
+exports.MIN_PRODUCT_ENTRIES = 1;
+exports.MAX_PRODUCT_ENTRIES = 5;
+exports.DEFAULT_CLIENT_ID = "";

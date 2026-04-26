@@ -1,0 +1,1 @@
+export const monitoringMethods: Map<string, () => {}> = new Map();

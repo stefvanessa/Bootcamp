@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.MIN_PRODUCT_CAPACITY_WAS_REACHED = exports.MAX_PRODUCT_CAPACITY_WAS_REACHED = exports.PROVIDED_QUANTITY_IS_INVALID = exports.ORDER_IS_UNDEFINED = exports.ENTRY_DOES_NOT_EXIST = exports.ENTRY_ADDED = exports.ENTRY_REMOVED = void 0;
+const defaultProductConfig_1 = require("../config/defaultProductConfig");
+exports.ENTRY_REMOVED = "Entry was removed succesfully from the order";
+exports.ENTRY_ADDED = "The product has been added to the order";
+exports.ENTRY_DOES_NOT_EXIST = "The entry you want to remove does not exist";
+exports.ORDER_IS_UNDEFINED = "The order is undefined";
+exports.PROVIDED_QUANTITY_IS_INVALID = `The quantity should be bigger than or equal to ${defaultProductConfig_1.MIN_PRODUCT_QUANTITY} and smaller than or equal to ${defaultProductConfig_1.MAX_PRODUCT_QUANTITY}`;
+exports.MAX_PRODUCT_CAPACITY_WAS_REACHED = "The new entry cannot be added because the maximum product capacity was reached";
+exports.MIN_PRODUCT_CAPACITY_WAS_REACHED = "The new entry cannot be added because the minimum product capacity was reached";

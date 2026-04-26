@@ -1,0 +1,3 @@
+export const MIN_ORDERS_NUMBER = 1
+export const MAX_ORDERS_NUMBER = 10
+export const TIME_INTERVAL_FOR_ORDER_QUEUE = 2000

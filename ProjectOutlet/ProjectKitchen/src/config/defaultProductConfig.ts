@@ -1,0 +1,3 @@
+export const MIN_PRODUCT_QUANTITY = 1
+export const MAX_PRODUCT_QUANTITY = 3
+export const DEFAULT_PRODUCT_QUANTITY = 1

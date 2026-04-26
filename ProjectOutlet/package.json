@@ -1,0 +1,50 @@
+{
+  "name": "projectoutlet",
+  "version": "1.0.0",
+  "description": "The Outlet project aims to create an environment in which an entity such as a Customer can purchase one or more Products.",
+  "main": "./dest/index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "npx tsc",
+    "build:lint": "tsc -p . && eslint .",
+    "lint": "eslint .",
+    "runFlow": "node ./dest/runFlow/index.js",
+    "randomFlow": "FLOW=Random node ./dest/runFlow/index.js",
+    "positiveFlow": "FLOW=Positive node ./dest/runFlow/index.js",
+    "negativeFlow": "FLOW=Negative node ./dest/runFlow/index.js",
+    "expireFlow": "FLOW=Expire node ./dest/runFlow/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^9.19.0",
+    "@faker-js/faker": "^8.4.1",
+    "@jest/globals": "^29.7.0",
+    "@types/cli-table": "^0.3.4",
+    "@types/figlet": "^1.7.0",
+    "@types/jest": "^29.5.14",
+    "@types/lodash": "^4.17.14",
+    "eslint": "^9.19.0",
+    "globals": "^15.14.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.22.0"
+  },
+  "dependencies": {
+    "bullmq": "^5.40.0",
+    "chalk": "^4.1.2",
+    "console-table-printer": "^2.12.1",
+    "easy-table": "^1.2.0",
+    "figlet": "^1.8.0",
+    "json-stringify-pretty-compact": "^3.0.0",
+    "lodash": "^4.17.21",
+    "unique-names-generator": "^4.7.1",
+    "uuid": "^11.0.5"
+  },
+  "exports": {
+    ".": "./dest/index.js",
+    "./CentralOrderSystem": "./dest/bzl/CentralOrderSystem.js",
+    "./customer": "./dest/bzl/customer.js"
+  }
+}
